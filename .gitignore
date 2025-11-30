@@ -43,6 +43,14 @@ Thumbs.db
 .coverage
 htmlcov/
 
-# Data files (optional - remove if you want to commit data)
-# app/data/*.json
+# Large data files
+data_raw/
+*.zip
+*.crdownload
+*.csv
+*.xlsx
+*.pdf
+
+# Keep app/data JSON files
+!app/data/*.json
 
